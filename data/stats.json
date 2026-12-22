@@ -1,8 +1,9 @@
 {
  "workshops_total": 17,
  "workshops_with_programme": 17,
- "papers": 255,
- "posters": 31,
+ "papers": 247,
+ "posters": 38,
+ "demo": 1,
  "talks": 17,
  "talks_by_kind": {
   "keynote": 1,
