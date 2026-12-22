@@ -1,6 +1,6 @@
 # Reed-Muller Workshop Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/RM_Atlas/**
+**Open the atlas: https://atlas-science.github.io/RM_Atlas/**
 
 A map of the people of the **Reed-Muller Workshop (RM)**, held every two years since 1993:
 the workshop on AND-EXOR (Reed-Muller) expressions of logic functions, decision diagrams,
@@ -74,8 +74,8 @@ a pull request that adds a line to `data/people.yaml`.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the
-[IWSBP Authors Atlas](https://github.com/ZeboZebo702/IWSBP_Atlas) and the
-[IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS). Every build also writes
+[IWSBP Authors Atlas](https://github.com/ATLAS-science/IWSBP_Atlas) and the
+[IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that the combined
 [Atlas of Science Conferences](https://github.com/ZeboZebo702/Atlas_Science) can follow one person
